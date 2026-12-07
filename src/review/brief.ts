@@ -24,7 +24,9 @@ function entry(desk:Desk,row:Assignment,bank:Map<string,Source>,radius:number){
   return {
     key:a.id,caption:{scene:a.scene,cue:a.cue,text:cue.text,range:a.span,time:[cue.at,cue.ends]},
     extracted:{year:a.year,kind:a.kind,subject:entity(a.subject),object:entity(a.object),view:a.view,
-      subjectAt:a.subjectEvidence.span,yearAt:a.yearEvidence?.span??null,objectAt:a.objectEvidence.span,verb:a.predicate},
+      subjectAt:a.subjectEvidence.span,yearAt:a.yearEvidence?.span??null,objectAt:a.objectEvidence.span,verb:a.predicate,
+      actionAt:a.actionSpan??a.span,negation:a.negation??null,coordination:a.coordination??null,
+      provisional:a.provisional===true},
     sources:sourceRows(row.check,bank,radius),
     stage:row.stage,evidence:row.evidence,
     reviews:row.records.map(r=>({reviewer:r.reviewer,role:r.role,note:r.note,disposition:r.disposition}))

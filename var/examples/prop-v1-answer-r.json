@@ -1,0 +1,22 @@
+{
+  "ticket": "prop-v1-research",
+  "fingerprint": "5076805c29dfc39cee658e1efbcbd256f694cffbd8d83547d202c1a97beda06b",
+  "reviewer": "clerk",
+  "answers": [
+    {
+      "assertion": "45bd74b3a21fa05b7e92f953356ad5",
+      "disposition": "approve",
+      "note": "初核：三个动作范围与甲叶引文逐字核对"
+    },
+    {
+      "assertion": "cf897273885ccc549d045c0f6b6679",
+      "disposition": "approve",
+      "note": "初核：三个动作范围与甲叶引文逐字核对"
+    },
+    {
+      "assertion": "e066b3434f37e201ac91533de04793",
+      "disposition": "approve",
+      "note": "初核：三个动作范围与甲叶引文逐字核对"
+    }
+  ]
+}

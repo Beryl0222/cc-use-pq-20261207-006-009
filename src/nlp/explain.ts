@@ -1,7 +1,7 @@
 import type {Desk} from '../model.js';
 import {span} from '../project.js';
 import {fields,integer,ordered,ref,requireValue} from '../value.js';
-import {mask,predicates,segment} from './discourse.js';
+import {mask,predicates,segment,actionSegments} from './discourse.js';
 import {dates,eligible,lexicon,names} from './lexicon.js';
 
 export function explain(desk:Desk,raw:unknown){
@@ -27,9 +27,18 @@ export function explain(desk:Desk,raw:unknown){
     const checks=desk.checks.filter(row=>row.assertion.scene===sceneId&&row.assertion.cue===cueId&&
       row.assertion.span.start===part.span.start);
     const alerts=desk.alerts.filter(row=>row.scene===sceneId&&row.cue===cueId&&row.span.start===part.span.start);
+    const actions=actionSegments(cue.text,part).map((range,j)=>{
+      const segmentClause={span:range,separator:part.separator,nested:[],malformed:false};
+      const visible=mask(cue.text,segmentClause);
+      const accepted=desk.checks.filter(row=>row.assertion.scene===sceneId&&row.assertion.cue===cueId&&
+        row.assertion.actionSpan?.start===range.start).map(row=>row.assertion.id);
+      const segmentAlerts=desk.alerts.filter(row=>row.scene===sceneId&&row.cue===cueId&&
+        row.span.start>=range.start&&row.span.end<=range.end).map(row=>row.id);
+      return {index:j+1,range,predicates:predicates(cue,segmentClause,visible),accepted,alerts:segmentAlerts};
+    });
     return {index:i+1,range:part.span,separator:part.separator,ignored:part.nested,invalid:part.malformed,
       explicitYears:years,approximateContext:when,predicates:predicates(cue,part,visible),names:hits,
-      alerts:alerts.map(r=>r.id),accepted:checks.map(r=>r.assertion.id)};
+      actions,alerts:alerts.map(r=>r.id),accepted:checks.map(r=>r.assertion.id)};
   });
   return {scene:sceneId,cue:cueId,original:span(cue.text,0,cue.text.length),
     clauses:result.filter(r=>only===null||r.index===only)};

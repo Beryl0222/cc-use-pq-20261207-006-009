@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "edition": "example-prop-v2",
+  "mode": "companion",
+  "source": "a5f30476fe147273cd895934200ac9f96da52bd452f0a4aaea667711055e5cde",
+  "chapters": [
+    {
+      "scene": "main",
+      "title": "局部否定修改后的同一条字幕",
+      "cues": [
+        {
+          "cue": "clip",
+          "at": 1000,
+          "ends": 8000,
+          "label": "历史说明",
+          "text": "阮岑担任校历使，到访了榆渡，但未使用青纹筹。",
+          "claims": [
+            {
+              "id": "e62d3a5e822b71e836e898baab0345",
+              "range": {
+                "start": 0,
+                "end": 21,
+                "quote": "阮岑担任校历使，到访了榆渡，但未使用青纹筹"
+              },
+              "evidence": [
+                {
+                  "document": "jia",
+                  "edition": "example-jia-1",
+                  "credit": "拟造《昭宁历簿》甲叶（本地示例，全部人名地名年号均为虚构）",
+                  "span": {
+                    "start": 5,
+                    "end": 12,
+                    "quote": "阮岑担任校历使"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "00ac1b52be2b681232cc74dcb13585",
+              "range": {
+                "start": 0,
+                "end": 21,
+                "quote": "阮岑担任校历使，到访了榆渡，但未使用青纹筹"
+              },
+              "evidence": [
+                {
+                  "document": "jia",
+                  "edition": "example-jia-1",
+                  "credit": "拟造《昭宁历簿》甲叶（本地示例，全部人名地名年号均为虚构）",
+                  "span": {
+                    "start": 13,
+                    "end": 19,
+                    "quote": "阮岑到访榆渡"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "rejected": [],
+  "digest": "aabe107b577e57b8f80385cdf48bfe5b120668086f4fc9eb4731c82f8b889501"
+}

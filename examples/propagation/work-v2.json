@@ -1,0 +1,41 @@
+{
+  "id": "propagation-demo",
+  "entities": [
+    { "id": "ruan", "kind": "person", "name": "阮岑", "aliases": [] },
+    { "id": "office", "kind": "office", "name": "校历使", "aliases": [] },
+    { "id": "ferry", "kind": "place", "name": "榆渡", "aliases": [] },
+    { "id": "rod", "kind": "object", "name": "青纹筹", "aliases": [] }
+  ],
+  "years": [
+    { "name": "昭宁", "first": 812, "last": 825 }
+  ],
+  "sources": [
+    {
+      "id": "jia",
+      "edition": "example-jia-1",
+      "credit": "拟造《昭宁历簿》甲叶（本地示例，全部人名地名年号均为虚构）",
+      "kind": "primary",
+      "text": "昭宁八年，阮岑担任校历使，阮岑到访榆渡，阮岑使用青纹筹。"
+    }
+  ],
+  "attestations": [
+    { "id": "att-office", "kind": "appointment", "subject": "ruan", "object": "office", "year": 820, "polarity": "supports", "document": "jia",
+      "span": { "start": 5, "end": 12, "quote": "阮岑担任校历使" } },
+    { "id": "att-ruan-ferry", "kind": "presence", "subject": "ruan", "object": "ferry", "year": 820, "polarity": "supports", "document": "jia",
+      "span": { "start": 13, "end": 19, "quote": "阮岑到访榆渡" } },
+    { "id": "att-ruan-rod", "kind": "use", "subject": "ruan", "object": "rod", "year": 820, "polarity": "supports", "document": "jia",
+      "span": { "start": 20, "end": 27, "quote": "阮岑使用青纹筹" } }
+  ],
+  "scenes": [
+    {
+      "id": "main",
+      "title": "局部否定修改后的同一条字幕",
+      "style": "explanation",
+      "anchorYear": 820,
+      "cues": [
+        { "id": "clip", "at": 1000, "ends": 8000, "form": "note", "speaker": null,
+          "text": "阮岑担任校历使，到访了榆渡，但未使用青纹筹。" }
+      ]
+    }
+  ]
+}

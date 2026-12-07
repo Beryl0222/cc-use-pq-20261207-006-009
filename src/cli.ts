@@ -29,10 +29,12 @@ async function main(raw:string[]){
   const data=await inputs(args);
   const value=table[name].use(data);
   if (output!==undefined){
-    const state=name==='receive'?(value as ReturnType<typeof table.receive.use>).desk:value;
+    const state=name==='receive'?(value as ReturnType<typeof table.receive.use>).desk:
+      name==='carry'?(value as {desk:unknown}).desk:value;
     const receipt=await publishJson(output,state);
-    const reviewed=name==='receive'?(value as ReturnType<typeof table.receive.use>).receipt:undefined;
-    console.log(JSON.stringify({...receipt,reviewed}));
+    const tail=name==='receive'?{reviewed:(value as ReturnType<typeof table.receive.use>).receipt}:
+      name==='carry'?{carry:(value as {report:unknown}).report}:{};
+    console.log(JSON.stringify({...receipt,...tail}));
   } else {
     console.log(JSON.stringify(value,null,2));
   }

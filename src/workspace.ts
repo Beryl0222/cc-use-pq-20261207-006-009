@@ -1,4 +1,5 @@
 import {prepare,readDesk,reviewQueue,reviewed} from './review/desk.js';
+import {carryReviews} from './review/carry.js';
 import {dispatch,receive} from './review/package.js';
 import {auditScene,compareScope,impact,readiness} from './review/impact.js';
 import {publication} from './edition/publish.js';
@@ -26,6 +27,7 @@ export const table={
   import:{args:['作品'],use:([raw])=>prepare(raw)},
   queue:{args:['台账','筛选'],use:([desk,search])=>reviewQueue(readDesk(desk),search)},
   review:{args:['台账','核对决定'],use:([desk,decisions])=>reviewed(readDesk(desk),decisions)},
+  carry:{args:['旧台账','新台账'],use:([before,after])=>carryReviews(readDesk(before),readDesk(after))},
   dispatch:{args:['台账','核对清单'],use:([desk,query])=>dispatch(readDesk(desk),query)},
   receive:{args:['台账','核对单','回单'],use:([desk,form,replies])=>receive(readDesk(desk),form,replies)},
   publish:{args:['台账','交付计划'],use:([desk,query])=>publication(readDesk(desk),query)},

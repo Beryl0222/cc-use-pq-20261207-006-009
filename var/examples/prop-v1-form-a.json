@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "desk": "efb72c3381cf00abec9ee63e26366ab8387f91c44cd1df89c04da4dc0891b465",
+  "kind": "advisor",
+  "ticket": "prop-v1-advisor",
+  "rows": [
+    {
+      "assertion": "45bd74b3a21fa05b7e92f953356ad5",
+      "evidence": "7c663ce11bf6d91610807f7f894e767cefb1969fdb694e4bb84e9802a72e90e1",
+      "scene": "main",
+      "cue": "clip",
+      "caption": "阮岑担任校历使，到访了榆渡，使用了青纹筹",
+      "year": 820
+    },
+    {
+      "assertion": "cf897273885ccc549d045c0f6b6679",
+      "evidence": "061a5d26281c1fa943029b4fc963e1815cb790ee8e0efdd41eaabe712a77f39f",
+      "scene": "main",
+      "cue": "clip",
+      "caption": "阮岑担任校历使，到访了榆渡，使用了青纹筹",
+      "year": 820
+    },
+    {
+      "assertion": "e066b3434f37e201ac91533de04793",
+      "evidence": "b04466b98e15a4793374812d4401e12a9b326dfa7a060214755a55069b21547d",
+      "scene": "main",
+      "cue": "clip",
+      "caption": "阮岑担任校历使，到访了榆渡，使用了青纹筹",
+      "year": 820
+    }
+  ],
+  "fingerprint": "33f8741a0f4dc9b1d26be9ea2fef2be2d34b3587aeb8fe5c018535bd51332a05"
+}

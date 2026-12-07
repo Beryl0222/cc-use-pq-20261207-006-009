@@ -4,9 +4,10 @@ import {span} from '../project.js';
 const pairs=new Map([['“','”'],['‘','’'],['「','」'],['『','』'],['（','）'],['(',')'],['《','》']]);
 const closing=new Set(pairs.values());
 const stop=new Set(['。','；',';','！','!','？','?']);
+const comma=new Set(['，',',']);
 const verbs:ReadonlyArray<readonly [ClaimKind,RegExp]>=[
   ['appointment',/出任|担任|任命为|受命任|升任/g],
-  ['presence',/到访|抵达|迁入|驻在/g],
+  ['presence',/到访|抵达|到达|到了|到过|迁入|驻在/g],
   ['use',/使用|携带|佩用|手持/g]
 ];
 export interface Clause {
@@ -55,6 +56,45 @@ export function mask(body:string,part:Clause){
   const letters=fold(part.span.quote).split('');
   for (const area of part.nested) letters.fill(' ',area.start-part.span.start,area.end-part.span.start);
   return letters.join('');
+}
+/**
+ * 在一个整句分句内部，按顶层逗号把多个动作拆成各自的原文范围。
+ * 引号、括号内的逗号不切分；返回的 Span 均为 cue.text 的绝对坐标。
+ */
+export function actionSegments(body:string,clause:Clause):Span[]{
+  const text=clause.span.quote;
+  const result:Span[]=[];
+  const stack:string[]=[];
+  let segStart=0;
+  const emit=(end:number)=>{
+    let left=segStart;
+    let ending=end;
+    while (left<ending&&/\s/.test(text[left])) left++;
+    while (ending>left&&/\s/.test(text[ending-1])) ending--;
+    if (ending>left) result.push(span(body,clause.span.start+left,clause.span.start+ending));
+    segStart=end+1;
+  };
+  for (let i=0;i<text.length;i++){
+    const mark=text[i];
+    const prior=stack.at(-1);
+    if (prior&&pairs.get(prior)===mark){
+      stack.pop();
+    } else if (pairs.has(mark)){
+      stack.push(mark);
+    } else if (!stack.length&&comma.has(mark)){
+      emit(i);
+    }
+  }
+  emit(text.length);
+  return result;
+}
+const negationWords=/(?:并未|并没有|不曾|从未|没有|未)/g;
+/** 取动作动词之前最后一个否定词的范围；否定只约束它紧邻的本动作。 */
+export function negationSpan(before:string,base:number):Span|null{
+  let last:RegExpExecArray|null=null;
+  for (const match of before.matchAll(negationWords)) last=match;
+  if (!last) return null;
+  return {start:base+last.index!,end:base+last.index!+last[0].length,quote:last[0]};
 }
 export function predicates(cue:Cue,clause:Clause,visible:string){
   return verbs.flatMap(([kind,query])=>[...visible.matchAll(query)].map(m=>({

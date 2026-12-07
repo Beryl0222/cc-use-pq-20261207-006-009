@@ -15,6 +15,19 @@ export interface Span {
   end:number;
   quote:string;
 }
+/** 拆开的并列对应结构：分别一一对应，或“或”选带来的多种读法。 */
+export interface Coordination {
+  mode:'respectively'|'disjunction';
+  /** 本候选在该组中的序号（分别对应序号或候选读法序号）。 */
+  index:number;
+  count:number;
+  /** 需要人工确认的关键段（分别结构的整体范围，或“或”选对象组）。 */
+  segment:Span;
+  /** “分别/各自”或连接“或/或者”的原词范围。 */
+  marker:Span|null;
+  subjects:Span[];
+  objects:Span[];
+}
 export interface Alias {
   word:string;
   from:number|null;
@@ -86,16 +99,32 @@ export interface Candidate extends Relation, Piece {
   subjectEvidence:Piece;
   objectEvidence:Piece;
   predicate:Span;
+  /** 该动作自身的小句原文范围（逗号/句号切分）；Piece.span 仍为原分句整段范围。 */
+  actionSpan?:Span;
+  /** 只管辖本动作的否定词原文范围（如“未”“并未”），肯定动作为 null。 */
+  negation?:Span|null;
+  /** 并列主体与并列对象的对应方式。 */
+  coordination?:Coordination;
+  /** 多种读法之一，尚未由人工选定，不能当作已认定的对应。 */
+  provisional?:boolean;
   audience:Style;
   speaker:string|null;
 }
+export interface AlertReading {
+  subject:string;
+  object:string;
+  subjectSpan:Span;
+  objectSpan:Span;
+}
 export interface Alert {
   id:string;
-  kind:'unclosed-delimiter'|'ambiguous-subject'|'ambiguous-object'|'unknown-year'|'mixed-predicate'|'unparsed-relation';
+  kind:'unclosed-delimiter'|'ambiguous-subject'|'ambiguous-object'|'unknown-year'|'mixed-predicate'|'unparsed-relation'|'coordinate-ambiguity';
   scene:string;
   cue:string;
   span:Span;
   detail:string;
+  /** 存在多种读法时留下的可核查候选（主体/对象及各自原文坐标）。 */
+  readings?:AlertReading[];
 }
 export interface Check {
   assertion:Candidate;

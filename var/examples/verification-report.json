@@ -1,0 +1,678 @@
+{
+  "generatedAt": "2026-12-07T19:26:46.287Z",
+  "note": "本地虚构示例：验证拆开的动作在初核/复核、局部否定修订携带与发布门禁中的影响",
+  "cases": [
+    {
+      "id": "mixed-clip",
+      "title": "① 混合肯否",
+      "sentence": "阮岑担任校历使，到访了榆渡，但未使用青纹筹。",
+      "actions": [
+        {
+          "id": "671d708e099dc2ab19c61374439a95",
+          "kind": "appointment",
+          "subject": "ruan",
+          "object": "office",
+          "view": "asserted",
+          "state": "matched",
+          "actionRange": "阮岑担任校历使",
+          "predicate": "担任",
+          "subjectBasis": "阮岑",
+          "subjectAt": [
+            0,
+            2
+          ],
+          "objectBasis": "校历使",
+          "negation": null,
+          "coordination": null,
+          "provisional": false
+        },
+        {
+          "id": "394b3595dfba66a02a50b07385231d",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "ferry",
+          "view": "asserted",
+          "state": "matched",
+          "actionRange": "到访了榆渡",
+          "predicate": "到访",
+          "subjectBasis": "阮岑",
+          "subjectAt": [
+            0,
+            2
+          ],
+          "objectBasis": "榆渡",
+          "negation": null,
+          "coordination": null,
+          "provisional": false
+        },
+        {
+          "id": "dcfd440908acb9a6de70533a068801",
+          "kind": "use",
+          "subject": "ruan",
+          "object": "rod",
+          "view": "negated",
+          "state": "nonassertion",
+          "actionRange": "但未使用青纹筹",
+          "predicate": "使用",
+          "subjectBasis": "阮岑",
+          "subjectAt": [
+            0,
+            2
+          ],
+          "objectBasis": "青纹筹",
+          "negation": "未",
+          "coordination": null,
+          "provisional": false
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "id": "resp-clip",
+      "title": "② 分别一一对应",
+      "sentence": "阮岑和阮峤分别到了榆渡和北庭。",
+      "actions": [
+        {
+          "id": "3e0b849ab4ec454ead30c9f88edcfd",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "ferry",
+          "view": "asserted",
+          "state": "matched",
+          "actionRange": "阮岑和阮峤分别到了榆渡和北庭",
+          "predicate": "到了",
+          "subjectBasis": "阮岑",
+          "subjectAt": [
+            0,
+            2
+          ],
+          "objectBasis": "榆渡",
+          "negation": null,
+          "coordination": {
+            "mode": "respectively",
+            "index": 0,
+            "count": 2,
+            "segment": {
+              "start": 0,
+              "end": 14,
+              "quote": "阮岑和阮峤分别到了榆渡和北庭"
+            },
+            "marker": {
+              "start": 5,
+              "end": 7,
+              "quote": "分别"
+            },
+            "subjects": [
+              {
+                "start": 0,
+                "end": 2,
+                "quote": "阮岑"
+              },
+              {
+                "start": 3,
+                "end": 5,
+                "quote": "阮峤"
+              }
+            ],
+            "objects": [
+              {
+                "start": 9,
+                "end": 11,
+                "quote": "榆渡"
+              },
+              {
+                "start": 12,
+                "end": 14,
+                "quote": "北庭"
+              }
+            ]
+          },
+          "provisional": false
+        },
+        {
+          "id": "746a438270b3b036bafb9c53390fbb",
+          "kind": "presence",
+          "subject": "qiao",
+          "object": "beiting",
+          "view": "asserted",
+          "state": "matched",
+          "actionRange": "阮岑和阮峤分别到了榆渡和北庭",
+          "predicate": "到了",
+          "subjectBasis": "阮峤",
+          "subjectAt": [
+            3,
+            5
+          ],
+          "objectBasis": "北庭",
+          "negation": null,
+          "coordination": {
+            "mode": "respectively",
+            "index": 1,
+            "count": 2,
+            "segment": {
+              "start": 0,
+              "end": 14,
+              "quote": "阮岑和阮峤分别到了榆渡和北庭"
+            },
+            "marker": {
+              "start": 5,
+              "end": 7,
+              "quote": "分别"
+            },
+            "subjects": [
+              {
+                "start": 0,
+                "end": 2,
+                "quote": "阮岑"
+              },
+              {
+                "start": 3,
+                "end": 5,
+                "quote": "阮峤"
+              }
+            ],
+            "objects": [
+              {
+                "start": 9,
+                "end": 11,
+                "quote": "榆渡"
+              },
+              {
+                "start": 12,
+                "end": 14,
+                "quote": "北庭"
+              }
+            ]
+          },
+          "provisional": false
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "id": "or-clip",
+      "title": "③ 两个地点可任选",
+      "sentence": "阮岑和阮峤到访榆渡或北庭。",
+      "actions": [
+        {
+          "id": "2765602584d8e97475a062a4a64dbf",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "ferry",
+          "view": "asserted",
+          "state": "matched",
+          "actionRange": "阮岑和阮峤到访榆渡或北庭",
+          "predicate": "到访",
+          "subjectBasis": "阮岑",
+          "subjectAt": [
+            0,
+            2
+          ],
+          "objectBasis": "榆渡",
+          "negation": null,
+          "coordination": {
+            "mode": "disjunction",
+            "index": 0,
+            "count": 4,
+            "segment": {
+              "start": 7,
+              "end": 12,
+              "quote": "榆渡或北庭"
+            },
+            "marker": {
+              "start": 9,
+              "end": 10,
+              "quote": "或"
+            },
+            "subjects": [
+              {
+                "start": 0,
+                "end": 2,
+                "quote": "阮岑"
+              },
+              {
+                "start": 3,
+                "end": 5,
+                "quote": "阮峤"
+              }
+            ],
+            "objects": [
+              {
+                "start": 7,
+                "end": 9,
+                "quote": "榆渡"
+              },
+              {
+                "start": 10,
+                "end": 12,
+                "quote": "北庭"
+              }
+            ]
+          },
+          "provisional": true
+        },
+        {
+          "id": "d90e8d2daea178a6533fa56c846dc2",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "beiting",
+          "view": "asserted",
+          "state": "unsupported",
+          "actionRange": "阮岑和阮峤到访榆渡或北庭",
+          "predicate": "到访",
+          "subjectBasis": "阮岑",
+          "subjectAt": [
+            0,
+            2
+          ],
+          "objectBasis": "北庭",
+          "negation": null,
+          "coordination": {
+            "mode": "disjunction",
+            "index": 1,
+            "count": 4,
+            "segment": {
+              "start": 7,
+              "end": 12,
+              "quote": "榆渡或北庭"
+            },
+            "marker": {
+              "start": 9,
+              "end": 10,
+              "quote": "或"
+            },
+            "subjects": [
+              {
+                "start": 0,
+                "end": 2,
+                "quote": "阮岑"
+              },
+              {
+                "start": 3,
+                "end": 5,
+                "quote": "阮峤"
+              }
+            ],
+            "objects": [
+              {
+                "start": 7,
+                "end": 9,
+                "quote": "榆渡"
+              },
+              {
+                "start": 10,
+                "end": 12,
+                "quote": "北庭"
+              }
+            ]
+          },
+          "provisional": true
+        },
+        {
+          "id": "5bdfa006d5f81d0bf2bf00cec422e9",
+          "kind": "presence",
+          "subject": "qiao",
+          "object": "ferry",
+          "view": "asserted",
+          "state": "unsupported",
+          "actionRange": "阮岑和阮峤到访榆渡或北庭",
+          "predicate": "到访",
+          "subjectBasis": "阮峤",
+          "subjectAt": [
+            3,
+            5
+          ],
+          "objectBasis": "榆渡",
+          "negation": null,
+          "coordination": {
+            "mode": "disjunction",
+            "index": 2,
+            "count": 4,
+            "segment": {
+              "start": 7,
+              "end": 12,
+              "quote": "榆渡或北庭"
+            },
+            "marker": {
+              "start": 9,
+              "end": 10,
+              "quote": "或"
+            },
+            "subjects": [
+              {
+                "start": 0,
+                "end": 2,
+                "quote": "阮岑"
+              },
+              {
+                "start": 3,
+                "end": 5,
+                "quote": "阮峤"
+              }
+            ],
+            "objects": [
+              {
+                "start": 7,
+                "end": 9,
+                "quote": "榆渡"
+              },
+              {
+                "start": 10,
+                "end": 12,
+                "quote": "北庭"
+              }
+            ]
+          },
+          "provisional": true
+        },
+        {
+          "id": "10afcf2547da9ef6a501b8ecaf38f2",
+          "kind": "presence",
+          "subject": "qiao",
+          "object": "beiting",
+          "view": "asserted",
+          "state": "matched",
+          "actionRange": "阮岑和阮峤到访榆渡或北庭",
+          "predicate": "到访",
+          "subjectBasis": "阮峤",
+          "subjectAt": [
+            3,
+            5
+          ],
+          "objectBasis": "北庭",
+          "negation": null,
+          "coordination": {
+            "mode": "disjunction",
+            "index": 3,
+            "count": 4,
+            "segment": {
+              "start": 7,
+              "end": 12,
+              "quote": "榆渡或北庭"
+            },
+            "marker": {
+              "start": 9,
+              "end": 10,
+              "quote": "或"
+            },
+            "subjects": [
+              {
+                "start": 0,
+                "end": 2,
+                "quote": "阮岑"
+              },
+              {
+                "start": 3,
+                "end": 5,
+                "quote": "阮峤"
+              }
+            ],
+            "objects": [
+              {
+                "start": 7,
+                "end": 9,
+                "quote": "榆渡"
+              },
+              {
+                "start": 10,
+                "end": 12,
+                "quote": "北庭"
+              }
+            ]
+          },
+          "provisional": true
+        }
+      ],
+      "alerts": [
+        {
+          "kind": "coordinate-ambiguity",
+          "segment": "榆渡或北庭",
+          "detail": "并列主体与“或”选地点存在多种对应读法，不能按排列顺序认定；已列出可核查候选，需人工确定对应段落",
+          "readings": [
+            {
+              "subject": "ruan",
+              "object": "ferry",
+              "subjectSpan": {
+                "start": 0,
+                "end": 2,
+                "quote": "阮岑"
+              },
+              "objectSpan": {
+                "start": 7,
+                "end": 9,
+                "quote": "榆渡"
+              }
+            },
+            {
+              "subject": "ruan",
+              "object": "beiting",
+              "subjectSpan": {
+                "start": 0,
+                "end": 2,
+                "quote": "阮岑"
+              },
+              "objectSpan": {
+                "start": 10,
+                "end": 12,
+                "quote": "北庭"
+              }
+            },
+            {
+              "subject": "qiao",
+              "object": "ferry",
+              "subjectSpan": {
+                "start": 3,
+                "end": 5,
+                "quote": "阮峤"
+              },
+              "objectSpan": {
+                "start": 7,
+                "end": 9,
+                "quote": "榆渡"
+              }
+            },
+            {
+              "subject": "qiao",
+              "object": "beiting",
+              "subjectSpan": {
+                "start": 3,
+                "end": 5,
+                "quote": "阮峤"
+              },
+              "objectSpan": {
+                "start": 10,
+                "end": 12,
+                "quote": "北庭"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cross-clip",
+      "title": "④ 动作跨标点",
+      "sentence": "阮岑担任校历使；次年到访榆渡，随后使用青纹筹。",
+      "actions": [
+        {
+          "id": "a820fbf4044c2ebc011675c0dac28b",
+          "kind": "appointment",
+          "subject": "ruan",
+          "object": "office",
+          "view": "asserted",
+          "state": "matched",
+          "actionRange": "阮岑担任校历使",
+          "predicate": "担任",
+          "subjectBasis": "阮岑",
+          "subjectAt": [
+            0,
+            2
+          ],
+          "objectBasis": "校历使",
+          "negation": null,
+          "coordination": null,
+          "provisional": false
+        },
+        {
+          "id": "07b091c8f00101e283c642252d5338",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "ferry",
+          "view": "asserted",
+          "state": "matched",
+          "actionRange": "次年到访榆渡",
+          "predicate": "到访",
+          "subjectBasis": "阮岑",
+          "subjectAt": [
+            0,
+            2
+          ],
+          "objectBasis": "榆渡",
+          "negation": null,
+          "coordination": null,
+          "provisional": false
+        },
+        {
+          "id": "a51ea9b198f940ada90c1345dd8f45",
+          "kind": "use",
+          "subject": "ruan",
+          "object": "rod",
+          "view": "asserted",
+          "state": "matched",
+          "actionRange": "随后使用青纹筹",
+          "predicate": "使用",
+          "subjectBasis": "阮岑",
+          "subjectAt": [
+            0,
+            2
+          ],
+          "objectBasis": "青纹筹",
+          "negation": null,
+          "coordination": null,
+          "provisional": false
+        }
+      ],
+      "alerts": []
+    }
+  ],
+  "propagation": {
+    "v1": {
+      "sentence": "阮岑担任校历使，到访了榆渡，使用了青纹筹。",
+      "publishedClaims": 3
+    },
+    "v2": {
+      "sentence": "阮岑担任校历使，到访了榆渡，但未使用青纹筹。"
+    },
+    "carry": {
+      "before": "efb72c3381cf00abec9ee63e26366ab8387f91c44cd1df89c04da4dc0891b465",
+      "after": "a5f30476fe147273cd895934200ac9f96da52bd452f0a4aaea667711055e5cde",
+      "carried": [
+        {
+          "key": "main/clip/appointment/ruan/office/820",
+          "from": "45bd74b3a21fa05b7e92f953356ad5",
+          "to": "e62d3a5e822b71e836e898baab0345",
+          "roles": [
+            "advisor",
+            "researcher"
+          ],
+          "reviewers": [
+            "historian",
+            "clerk"
+          ]
+        },
+        {
+          "key": "main/clip/presence/ruan/ferry/820",
+          "from": "cf897273885ccc549d045c0f6b6679",
+          "to": "00ac1b52be2b681232cc74dcb13585",
+          "roles": [
+            "advisor",
+            "researcher"
+          ],
+          "reviewers": [
+            "historian",
+            "clerk"
+          ]
+        }
+      ],
+      "reopened": [
+        {
+          "key": "main/clip/use/ruan/rod/820",
+          "oldAssertion": "e066b3434f37e201ac91533de04793",
+          "newAssertion": "40f82d24c81a72f49b19a67f7072c8",
+          "reason": "polarity-changed",
+          "previousReviews": [
+            {
+              "assertion": "e066b3434f37e201ac91533de04793",
+              "role": "advisor",
+              "reviewer": "historian",
+              "disposition": "approve",
+              "fingerprint": "b04466b98e15a4793374812d4401e12a9b326dfa7a060214755a55069b21547d",
+              "note": "复核：出处与动作范围逐字相符，可入科普说明"
+            },
+            {
+              "assertion": "e066b3434f37e201ac91533de04793",
+              "role": "researcher",
+              "reviewer": "clerk",
+              "disposition": "approve",
+              "fingerprint": "b04466b98e15a4793374812d4401e12a9b326dfa7a060214755a55069b21547d",
+              "note": "初核：三个动作范围与甲叶引文逐字核对"
+            }
+          ]
+        }
+      ],
+      "removed": [],
+      "reviewsCarried": 4
+    },
+    "consoleRows": [
+      {
+        "action": "阮岑担任校历使",
+        "stage": "cleared",
+        "reviews": [
+          "advisor:historian/approve",
+          "researcher:clerk/approve"
+        ]
+      },
+      {
+        "action": "到访了榆渡",
+        "stage": "cleared",
+        "reviews": [
+          "advisor:historian/approve",
+          "researcher:clerk/approve"
+        ]
+      },
+      {
+        "action": "但未使用青纹筹",
+        "stage": "not-a-claim",
+        "reviews": []
+      }
+    ],
+    "v2PublishedClaims": [
+      {
+        "id": "e62d3a5e822b71e836e898baab0345",
+        "range": "阮岑担任校历使，到访了榆渡，但未使用青纹筹"
+      },
+      {
+        "id": "00ac1b52be2b681232cc74dcb13585",
+        "range": "阮岑担任校历使，到访了榆渡，但未使用青纹筹"
+      }
+    ],
+    "v2Rejected": []
+  },
+  "blocking": {
+    "partial": {
+      "rejected": [
+        {
+          "scene": "main",
+          "cue": "clip"
+        }
+      ],
+      "hasPendingIssue": true,
+      "publishedClaims": 0
+    },
+    "complete": {
+      "rejected": [],
+      "publishedClaims": 3
+    }
+  },
+  "ok": true
+}

@@ -1,0 +1,350 @@
+{
+  "schema": 1,
+  "work": {
+    "id": "propagation-demo",
+    "entities": [
+      {
+        "id": "ferry",
+        "kind": "place",
+        "name": "榆渡",
+        "aliases": []
+      },
+      {
+        "id": "office",
+        "kind": "office",
+        "name": "校历使",
+        "aliases": []
+      },
+      {
+        "id": "rod",
+        "kind": "object",
+        "name": "青纹筹",
+        "aliases": []
+      },
+      {
+        "id": "ruan",
+        "kind": "person",
+        "name": "阮岑",
+        "aliases": []
+      }
+    ],
+    "years": [
+      {
+        "name": "昭宁",
+        "first": 812,
+        "last": 825
+      }
+    ],
+    "sources": [
+      {
+        "id": "jia",
+        "edition": "example-jia-1",
+        "credit": "拟造《昭宁历簿》甲叶（本地示例，全部人名地名年号均为虚构）",
+        "kind": "primary",
+        "text": "昭宁八年，阮岑担任校历使，阮岑到访榆渡，阮岑使用青纹筹。"
+      }
+    ],
+    "attestations": [
+      {
+        "id": "att-office",
+        "kind": "appointment",
+        "subject": "ruan",
+        "object": "office",
+        "year": 820,
+        "polarity": "supports",
+        "document": "jia",
+        "span": {
+          "start": 5,
+          "end": 12,
+          "quote": "阮岑担任校历使"
+        }
+      },
+      {
+        "id": "att-ruan-ferry",
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "ferry",
+        "year": 820,
+        "polarity": "supports",
+        "document": "jia",
+        "span": {
+          "start": 13,
+          "end": 19,
+          "quote": "阮岑到访榆渡"
+        }
+      },
+      {
+        "id": "att-ruan-rod",
+        "kind": "use",
+        "subject": "ruan",
+        "object": "rod",
+        "year": 820,
+        "polarity": "supports",
+        "document": "jia",
+        "span": {
+          "start": 20,
+          "end": 27,
+          "quote": "阮岑使用青纹筹"
+        }
+      }
+    ],
+    "scenes": [
+      {
+        "id": "main",
+        "title": "一条字幕里的三个拆开动作",
+        "style": "explanation",
+        "anchorYear": 820,
+        "cues": [
+          {
+            "id": "clip",
+            "at": 1000,
+            "ends": 8000,
+            "form": "note",
+            "speaker": null,
+            "text": "阮岑担任校历使，到访了榆渡，使用了青纹筹。"
+          }
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "assertion": {
+        "id": "45bd74b3a21fa05b7e92f953356ad5",
+        "scene": "main",
+        "cue": "clip",
+        "span": {
+          "start": 0,
+          "end": 20,
+          "quote": "阮岑担任校历使，到访了榆渡，使用了青纹筹"
+        },
+        "actionSpan": {
+          "start": 0,
+          "end": 7,
+          "quote": "阮岑担任校历使"
+        },
+        "kind": "appointment",
+        "subject": "ruan",
+        "object": "office",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "main/clip/0/2",
+          "scene": "main",
+          "cue": "clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "main/clip/4/7",
+          "scene": "main",
+          "cue": "clip",
+          "span": {
+            "start": 4,
+            "end": 7,
+            "quote": "校历使"
+          }
+        },
+        "predicate": {
+          "start": 2,
+          "end": 4,
+          "quote": "担任"
+        },
+        "negation": null,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-office",
+          "kind": "appointment",
+          "subject": "ruan",
+          "object": "office",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 5,
+            "end": 12,
+            "quote": "阮岑担任校历使"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    },
+    {
+      "assertion": {
+        "id": "cf897273885ccc549d045c0f6b6679",
+        "scene": "main",
+        "cue": "clip",
+        "span": {
+          "start": 0,
+          "end": 20,
+          "quote": "阮岑担任校历使，到访了榆渡，使用了青纹筹"
+        },
+        "actionSpan": {
+          "start": 8,
+          "end": 13,
+          "quote": "到访了榆渡"
+        },
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "ferry",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "main/clip/0/2",
+          "scene": "main",
+          "cue": "clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "main/clip/11/13",
+          "scene": "main",
+          "cue": "clip",
+          "span": {
+            "start": 11,
+            "end": 13,
+            "quote": "榆渡"
+          }
+        },
+        "predicate": {
+          "start": 8,
+          "end": 10,
+          "quote": "到访"
+        },
+        "negation": null,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-ruan-ferry",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "ferry",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 13,
+            "end": 19,
+            "quote": "阮岑到访榆渡"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    },
+    {
+      "assertion": {
+        "id": "e066b3434f37e201ac91533de04793",
+        "scene": "main",
+        "cue": "clip",
+        "span": {
+          "start": 0,
+          "end": 20,
+          "quote": "阮岑担任校历使，到访了榆渡，使用了青纹筹"
+        },
+        "actionSpan": {
+          "start": 14,
+          "end": 20,
+          "quote": "使用了青纹筹"
+        },
+        "kind": "use",
+        "subject": "ruan",
+        "object": "rod",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "main/clip/0/2",
+          "scene": "main",
+          "cue": "clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "main/clip/17/20",
+          "scene": "main",
+          "cue": "clip",
+          "span": {
+            "start": 17,
+            "end": 20,
+            "quote": "青纹筹"
+          }
+        },
+        "predicate": {
+          "start": 14,
+          "end": 16,
+          "quote": "使用"
+        },
+        "negation": null,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-ruan-rod",
+          "kind": "use",
+          "subject": "ruan",
+          "object": "rod",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 20,
+            "end": 27,
+            "quote": "阮岑使用青纹筹"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    }
+  ],
+  "alerts": [],
+  "fingerprint": "efb72c3381cf00abec9ee63e26366ab8387f91c44cd1df89c04da4dc0891b465",
+  "reviews": [
+    {
+      "assertion": "45bd74b3a21fa05b7e92f953356ad5",
+      "role": "researcher",
+      "reviewer": "clerk",
+      "disposition": "approve",
+      "fingerprint": "7c663ce11bf6d91610807f7f894e767cefb1969fdb694e4bb84e9802a72e90e1",
+      "note": "初核：三个动作范围与甲叶引文逐字核对"
+    },
+    {
+      "assertion": "cf897273885ccc549d045c0f6b6679",
+      "role": "researcher",
+      "reviewer": "clerk",
+      "disposition": "approve",
+      "fingerprint": "061a5d26281c1fa943029b4fc963e1815cb790ee8e0efdd41eaabe712a77f39f",
+      "note": "初核：三个动作范围与甲叶引文逐字核对"
+    },
+    {
+      "assertion": "e066b3434f37e201ac91533de04793",
+      "role": "researcher",
+      "reviewer": "clerk",
+      "disposition": "approve",
+      "fingerprint": "b04466b98e15a4793374812d4401e12a9b326dfa7a060214755a55069b21547d",
+      "note": "初核：三个动作范围与甲叶引文逐字核对"
+    }
+  ]
+}

@@ -1,0 +1,1312 @@
+{
+  "schema": 1,
+  "work": {
+    "id": "pattern-split-demo",
+    "entities": [
+      {
+        "id": "beiting",
+        "kind": "place",
+        "name": "北庭",
+        "aliases": []
+      },
+      {
+        "id": "ferry",
+        "kind": "place",
+        "name": "榆渡",
+        "aliases": []
+      },
+      {
+        "id": "office",
+        "kind": "office",
+        "name": "校历使",
+        "aliases": []
+      },
+      {
+        "id": "qiao",
+        "kind": "person",
+        "name": "阮峤",
+        "aliases": []
+      },
+      {
+        "id": "rod",
+        "kind": "object",
+        "name": "青纹筹",
+        "aliases": []
+      },
+      {
+        "id": "ruan",
+        "kind": "person",
+        "name": "阮岑",
+        "aliases": []
+      }
+    ],
+    "years": [
+      {
+        "name": "昭宁",
+        "first": 812,
+        "last": 825
+      }
+    ],
+    "sources": [
+      {
+        "id": "jia",
+        "edition": "example-jia-1",
+        "credit": "拟造《昭宁历簿》甲叶（本地示例，全部人名地名年号均为虚构）",
+        "kind": "primary",
+        "text": "昭宁八年，阮岑担任校历使，阮岑到访榆渡，阮岑使用青纹筹。阮峤到访北庭。"
+      }
+    ],
+    "attestations": [
+      {
+        "id": "att-office",
+        "kind": "appointment",
+        "subject": "ruan",
+        "object": "office",
+        "year": 820,
+        "polarity": "supports",
+        "document": "jia",
+        "span": {
+          "start": 5,
+          "end": 12,
+          "quote": "阮岑担任校历使"
+        }
+      },
+      {
+        "id": "att-qiao-beiting",
+        "kind": "presence",
+        "subject": "qiao",
+        "object": "beiting",
+        "year": 820,
+        "polarity": "supports",
+        "document": "jia",
+        "span": {
+          "start": 28,
+          "end": 34,
+          "quote": "阮峤到访北庭"
+        }
+      },
+      {
+        "id": "att-ruan-ferry",
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "ferry",
+        "year": 820,
+        "polarity": "supports",
+        "document": "jia",
+        "span": {
+          "start": 13,
+          "end": 19,
+          "quote": "阮岑到访榆渡"
+        }
+      },
+      {
+        "id": "att-ruan-rod",
+        "kind": "use",
+        "subject": "ruan",
+        "object": "rod",
+        "year": 820,
+        "polarity": "supports",
+        "document": "jia",
+        "span": {
+          "start": 20,
+          "end": 27,
+          "quote": "阮岑使用青纹筹"
+        }
+      }
+    ],
+    "scenes": [
+      {
+        "id": "mixed",
+        "title": "混合肯否：一句三动作，否定各管各的",
+        "style": "explanation",
+        "anchorYear": 820,
+        "cues": [
+          {
+            "id": "mixed-clip",
+            "at": 1000,
+            "ends": 5000,
+            "form": "note",
+            "speaker": null,
+            "text": "阮岑担任校历使，到访了榆渡，但未使用青纹筹。"
+          }
+        ]
+      },
+      {
+        "id": "respectively",
+        "title": "分别一一对应：按明确顺序配对",
+        "style": "explanation",
+        "anchorYear": 820,
+        "cues": [
+          {
+            "id": "resp-clip",
+            "at": 1000,
+            "ends": 5000,
+            "form": "note",
+            "speaker": null,
+            "text": "阮岑和阮峤分别到了榆渡和北庭。"
+          }
+        ]
+      },
+      {
+        "id": "disjunction",
+        "title": "两个地点可任选：或字读法不能按顺序认定",
+        "style": "explanation",
+        "anchorYear": 820,
+        "cues": [
+          {
+            "id": "or-clip",
+            "at": 1000,
+            "ends": 5000,
+            "form": "note",
+            "speaker": null,
+            "text": "阮岑和阮峤到访榆渡或北庭。"
+          }
+        ]
+      },
+      {
+        "id": "cross-punctuation",
+        "title": "动作跨标点：后半句省略人名时沿用上个主体依据",
+        "style": "explanation",
+        "anchorYear": 820,
+        "cues": [
+          {
+            "id": "cross-clip",
+            "at": 1000,
+            "ends": 6000,
+            "form": "note",
+            "speaker": null,
+            "text": "阮岑担任校历使；次年到访榆渡，随后使用青纹筹。"
+          }
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "assertion": {
+        "id": "671d708e099dc2ab19c61374439a95",
+        "scene": "mixed",
+        "cue": "mixed-clip",
+        "span": {
+          "start": 0,
+          "end": 21,
+          "quote": "阮岑担任校历使，到访了榆渡，但未使用青纹筹"
+        },
+        "actionSpan": {
+          "start": 0,
+          "end": 7,
+          "quote": "阮岑担任校历使"
+        },
+        "kind": "appointment",
+        "subject": "ruan",
+        "object": "office",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "mixed/mixed-clip/0/2",
+          "scene": "mixed",
+          "cue": "mixed-clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "mixed/mixed-clip/4/7",
+          "scene": "mixed",
+          "cue": "mixed-clip",
+          "span": {
+            "start": 4,
+            "end": 7,
+            "quote": "校历使"
+          }
+        },
+        "predicate": {
+          "start": 2,
+          "end": 4,
+          "quote": "担任"
+        },
+        "negation": null,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-office",
+          "kind": "appointment",
+          "subject": "ruan",
+          "object": "office",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 5,
+            "end": 12,
+            "quote": "阮岑担任校历使"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    },
+    {
+      "assertion": {
+        "id": "394b3595dfba66a02a50b07385231d",
+        "scene": "mixed",
+        "cue": "mixed-clip",
+        "span": {
+          "start": 0,
+          "end": 21,
+          "quote": "阮岑担任校历使，到访了榆渡，但未使用青纹筹"
+        },
+        "actionSpan": {
+          "start": 8,
+          "end": 13,
+          "quote": "到访了榆渡"
+        },
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "ferry",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "mixed/mixed-clip/0/2",
+          "scene": "mixed",
+          "cue": "mixed-clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "mixed/mixed-clip/11/13",
+          "scene": "mixed",
+          "cue": "mixed-clip",
+          "span": {
+            "start": 11,
+            "end": 13,
+            "quote": "榆渡"
+          }
+        },
+        "predicate": {
+          "start": 8,
+          "end": 10,
+          "quote": "到访"
+        },
+        "negation": null,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-ruan-ferry",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "ferry",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 13,
+            "end": 19,
+            "quote": "阮岑到访榆渡"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    },
+    {
+      "assertion": {
+        "id": "dcfd440908acb9a6de70533a068801",
+        "scene": "mixed",
+        "cue": "mixed-clip",
+        "span": {
+          "start": 0,
+          "end": 21,
+          "quote": "阮岑担任校历使，到访了榆渡，但未使用青纹筹"
+        },
+        "actionSpan": {
+          "start": 14,
+          "end": 21,
+          "quote": "但未使用青纹筹"
+        },
+        "kind": "use",
+        "subject": "ruan",
+        "object": "rod",
+        "year": 820,
+        "view": "negated",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "mixed/mixed-clip/0/2",
+          "scene": "mixed",
+          "cue": "mixed-clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "mixed/mixed-clip/18/21",
+          "scene": "mixed",
+          "cue": "mixed-clip",
+          "span": {
+            "start": 18,
+            "end": 21,
+            "quote": "青纹筹"
+          }
+        },
+        "predicate": {
+          "start": 16,
+          "end": 18,
+          "quote": "使用"
+        },
+        "negation": {
+          "start": 15,
+          "end": 16,
+          "quote": "未"
+        },
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-ruan-rod",
+          "kind": "use",
+          "subject": "ruan",
+          "object": "rod",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 20,
+            "end": 27,
+            "quote": "阮岑使用青纹筹"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "nonassertion"
+    },
+    {
+      "assertion": {
+        "id": "3e0b849ab4ec454ead30c9f88edcfd",
+        "scene": "respectively",
+        "cue": "resp-clip",
+        "span": {
+          "start": 0,
+          "end": 14,
+          "quote": "阮岑和阮峤分别到了榆渡和北庭"
+        },
+        "actionSpan": {
+          "start": 0,
+          "end": 14,
+          "quote": "阮岑和阮峤分别到了榆渡和北庭"
+        },
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "ferry",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "respectively/resp-clip/0/2",
+          "scene": "respectively",
+          "cue": "resp-clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "respectively/resp-clip/9/11",
+          "scene": "respectively",
+          "cue": "resp-clip",
+          "span": {
+            "start": 9,
+            "end": 11,
+            "quote": "榆渡"
+          }
+        },
+        "predicate": {
+          "start": 7,
+          "end": 9,
+          "quote": "到了"
+        },
+        "negation": null,
+        "coordination": {
+          "mode": "respectively",
+          "index": 0,
+          "count": 2,
+          "segment": {
+            "start": 0,
+            "end": 14,
+            "quote": "阮岑和阮峤分别到了榆渡和北庭"
+          },
+          "marker": {
+            "start": 5,
+            "end": 7,
+            "quote": "分别"
+          },
+          "subjects": [
+            {
+              "start": 0,
+              "end": 2,
+              "quote": "阮岑"
+            },
+            {
+              "start": 3,
+              "end": 5,
+              "quote": "阮峤"
+            }
+          ],
+          "objects": [
+            {
+              "start": 9,
+              "end": 11,
+              "quote": "榆渡"
+            },
+            {
+              "start": 12,
+              "end": 14,
+              "quote": "北庭"
+            }
+          ]
+        },
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-ruan-ferry",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "ferry",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 13,
+            "end": 19,
+            "quote": "阮岑到访榆渡"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    },
+    {
+      "assertion": {
+        "id": "746a438270b3b036bafb9c53390fbb",
+        "scene": "respectively",
+        "cue": "resp-clip",
+        "span": {
+          "start": 0,
+          "end": 14,
+          "quote": "阮岑和阮峤分别到了榆渡和北庭"
+        },
+        "actionSpan": {
+          "start": 0,
+          "end": 14,
+          "quote": "阮岑和阮峤分别到了榆渡和北庭"
+        },
+        "kind": "presence",
+        "subject": "qiao",
+        "object": "beiting",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "respectively/resp-clip/3/5",
+          "scene": "respectively",
+          "cue": "resp-clip",
+          "span": {
+            "start": 3,
+            "end": 5,
+            "quote": "阮峤"
+          }
+        },
+        "objectEvidence": {
+          "id": "respectively/resp-clip/12/14",
+          "scene": "respectively",
+          "cue": "resp-clip",
+          "span": {
+            "start": 12,
+            "end": 14,
+            "quote": "北庭"
+          }
+        },
+        "predicate": {
+          "start": 7,
+          "end": 9,
+          "quote": "到了"
+        },
+        "negation": null,
+        "coordination": {
+          "mode": "respectively",
+          "index": 1,
+          "count": 2,
+          "segment": {
+            "start": 0,
+            "end": 14,
+            "quote": "阮岑和阮峤分别到了榆渡和北庭"
+          },
+          "marker": {
+            "start": 5,
+            "end": 7,
+            "quote": "分别"
+          },
+          "subjects": [
+            {
+              "start": 0,
+              "end": 2,
+              "quote": "阮岑"
+            },
+            {
+              "start": 3,
+              "end": 5,
+              "quote": "阮峤"
+            }
+          ],
+          "objects": [
+            {
+              "start": 9,
+              "end": 11,
+              "quote": "榆渡"
+            },
+            {
+              "start": 12,
+              "end": 14,
+              "quote": "北庭"
+            }
+          ]
+        },
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-qiao-beiting",
+          "kind": "presence",
+          "subject": "qiao",
+          "object": "beiting",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 28,
+            "end": 34,
+            "quote": "阮峤到访北庭"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    },
+    {
+      "assertion": {
+        "id": "2765602584d8e97475a062a4a64dbf",
+        "scene": "disjunction",
+        "cue": "or-clip",
+        "span": {
+          "start": 0,
+          "end": 12,
+          "quote": "阮岑和阮峤到访榆渡或北庭"
+        },
+        "actionSpan": {
+          "start": 0,
+          "end": 12,
+          "quote": "阮岑和阮峤到访榆渡或北庭"
+        },
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "ferry",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "disjunction/or-clip/0/2",
+          "scene": "disjunction",
+          "cue": "or-clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "disjunction/or-clip/7/9",
+          "scene": "disjunction",
+          "cue": "or-clip",
+          "span": {
+            "start": 7,
+            "end": 9,
+            "quote": "榆渡"
+          }
+        },
+        "predicate": {
+          "start": 5,
+          "end": 7,
+          "quote": "到访"
+        },
+        "negation": null,
+        "coordination": {
+          "mode": "disjunction",
+          "index": 0,
+          "count": 4,
+          "segment": {
+            "start": 7,
+            "end": 12,
+            "quote": "榆渡或北庭"
+          },
+          "marker": {
+            "start": 9,
+            "end": 10,
+            "quote": "或"
+          },
+          "subjects": [
+            {
+              "start": 0,
+              "end": 2,
+              "quote": "阮岑"
+            },
+            {
+              "start": 3,
+              "end": 5,
+              "quote": "阮峤"
+            }
+          ],
+          "objects": [
+            {
+              "start": 7,
+              "end": 9,
+              "quote": "榆渡"
+            },
+            {
+              "start": 10,
+              "end": 12,
+              "quote": "北庭"
+            }
+          ]
+        },
+        "provisional": true,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-ruan-ferry",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "ferry",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 13,
+            "end": 19,
+            "quote": "阮岑到访榆渡"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    },
+    {
+      "assertion": {
+        "id": "d90e8d2daea178a6533fa56c846dc2",
+        "scene": "disjunction",
+        "cue": "or-clip",
+        "span": {
+          "start": 0,
+          "end": 12,
+          "quote": "阮岑和阮峤到访榆渡或北庭"
+        },
+        "actionSpan": {
+          "start": 0,
+          "end": 12,
+          "quote": "阮岑和阮峤到访榆渡或北庭"
+        },
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "beiting",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "disjunction/or-clip/0/2",
+          "scene": "disjunction",
+          "cue": "or-clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "disjunction/or-clip/10/12",
+          "scene": "disjunction",
+          "cue": "or-clip",
+          "span": {
+            "start": 10,
+            "end": 12,
+            "quote": "北庭"
+          }
+        },
+        "predicate": {
+          "start": 5,
+          "end": 7,
+          "quote": "到访"
+        },
+        "negation": null,
+        "coordination": {
+          "mode": "disjunction",
+          "index": 1,
+          "count": 4,
+          "segment": {
+            "start": 7,
+            "end": 12,
+            "quote": "榆渡或北庭"
+          },
+          "marker": {
+            "start": 9,
+            "end": 10,
+            "quote": "或"
+          },
+          "subjects": [
+            {
+              "start": 0,
+              "end": 2,
+              "quote": "阮岑"
+            },
+            {
+              "start": 3,
+              "end": 5,
+              "quote": "阮峤"
+            }
+          ],
+          "objects": [
+            {
+              "start": 7,
+              "end": 9,
+              "quote": "榆渡"
+            },
+            {
+              "start": 10,
+              "end": 12,
+              "quote": "北庭"
+            }
+          ]
+        },
+        "provisional": true,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [],
+      "contrary": [],
+      "background": [],
+      "state": "unsupported"
+    },
+    {
+      "assertion": {
+        "id": "5bdfa006d5f81d0bf2bf00cec422e9",
+        "scene": "disjunction",
+        "cue": "or-clip",
+        "span": {
+          "start": 0,
+          "end": 12,
+          "quote": "阮岑和阮峤到访榆渡或北庭"
+        },
+        "actionSpan": {
+          "start": 0,
+          "end": 12,
+          "quote": "阮岑和阮峤到访榆渡或北庭"
+        },
+        "kind": "presence",
+        "subject": "qiao",
+        "object": "ferry",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "disjunction/or-clip/3/5",
+          "scene": "disjunction",
+          "cue": "or-clip",
+          "span": {
+            "start": 3,
+            "end": 5,
+            "quote": "阮峤"
+          }
+        },
+        "objectEvidence": {
+          "id": "disjunction/or-clip/7/9",
+          "scene": "disjunction",
+          "cue": "or-clip",
+          "span": {
+            "start": 7,
+            "end": 9,
+            "quote": "榆渡"
+          }
+        },
+        "predicate": {
+          "start": 5,
+          "end": 7,
+          "quote": "到访"
+        },
+        "negation": null,
+        "coordination": {
+          "mode": "disjunction",
+          "index": 2,
+          "count": 4,
+          "segment": {
+            "start": 7,
+            "end": 12,
+            "quote": "榆渡或北庭"
+          },
+          "marker": {
+            "start": 9,
+            "end": 10,
+            "quote": "或"
+          },
+          "subjects": [
+            {
+              "start": 0,
+              "end": 2,
+              "quote": "阮岑"
+            },
+            {
+              "start": 3,
+              "end": 5,
+              "quote": "阮峤"
+            }
+          ],
+          "objects": [
+            {
+              "start": 7,
+              "end": 9,
+              "quote": "榆渡"
+            },
+            {
+              "start": 10,
+              "end": 12,
+              "quote": "北庭"
+            }
+          ]
+        },
+        "provisional": true,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [],
+      "contrary": [],
+      "background": [],
+      "state": "unsupported"
+    },
+    {
+      "assertion": {
+        "id": "10afcf2547da9ef6a501b8ecaf38f2",
+        "scene": "disjunction",
+        "cue": "or-clip",
+        "span": {
+          "start": 0,
+          "end": 12,
+          "quote": "阮岑和阮峤到访榆渡或北庭"
+        },
+        "actionSpan": {
+          "start": 0,
+          "end": 12,
+          "quote": "阮岑和阮峤到访榆渡或北庭"
+        },
+        "kind": "presence",
+        "subject": "qiao",
+        "object": "beiting",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "disjunction/or-clip/3/5",
+          "scene": "disjunction",
+          "cue": "or-clip",
+          "span": {
+            "start": 3,
+            "end": 5,
+            "quote": "阮峤"
+          }
+        },
+        "objectEvidence": {
+          "id": "disjunction/or-clip/10/12",
+          "scene": "disjunction",
+          "cue": "or-clip",
+          "span": {
+            "start": 10,
+            "end": 12,
+            "quote": "北庭"
+          }
+        },
+        "predicate": {
+          "start": 5,
+          "end": 7,
+          "quote": "到访"
+        },
+        "negation": null,
+        "coordination": {
+          "mode": "disjunction",
+          "index": 3,
+          "count": 4,
+          "segment": {
+            "start": 7,
+            "end": 12,
+            "quote": "榆渡或北庭"
+          },
+          "marker": {
+            "start": 9,
+            "end": 10,
+            "quote": "或"
+          },
+          "subjects": [
+            {
+              "start": 0,
+              "end": 2,
+              "quote": "阮岑"
+            },
+            {
+              "start": 3,
+              "end": 5,
+              "quote": "阮峤"
+            }
+          ],
+          "objects": [
+            {
+              "start": 7,
+              "end": 9,
+              "quote": "榆渡"
+            },
+            {
+              "start": 10,
+              "end": 12,
+              "quote": "北庭"
+            }
+          ]
+        },
+        "provisional": true,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-qiao-beiting",
+          "kind": "presence",
+          "subject": "qiao",
+          "object": "beiting",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 28,
+            "end": 34,
+            "quote": "阮峤到访北庭"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    },
+    {
+      "assertion": {
+        "id": "a820fbf4044c2ebc011675c0dac28b",
+        "scene": "cross-punctuation",
+        "cue": "cross-clip",
+        "span": {
+          "start": 0,
+          "end": 7,
+          "quote": "阮岑担任校历使"
+        },
+        "actionSpan": {
+          "start": 0,
+          "end": 7,
+          "quote": "阮岑担任校历使"
+        },
+        "kind": "appointment",
+        "subject": "ruan",
+        "object": "office",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "cross-punctuation/cross-clip/0/2",
+          "scene": "cross-punctuation",
+          "cue": "cross-clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "cross-punctuation/cross-clip/4/7",
+          "scene": "cross-punctuation",
+          "cue": "cross-clip",
+          "span": {
+            "start": 4,
+            "end": 7,
+            "quote": "校历使"
+          }
+        },
+        "predicate": {
+          "start": 2,
+          "end": 4,
+          "quote": "担任"
+        },
+        "negation": null,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-office",
+          "kind": "appointment",
+          "subject": "ruan",
+          "object": "office",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 5,
+            "end": 12,
+            "quote": "阮岑担任校历使"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    },
+    {
+      "assertion": {
+        "id": "07b091c8f00101e283c642252d5338",
+        "scene": "cross-punctuation",
+        "cue": "cross-clip",
+        "span": {
+          "start": 8,
+          "end": 22,
+          "quote": "次年到访榆渡，随后使用青纹筹"
+        },
+        "actionSpan": {
+          "start": 8,
+          "end": 14,
+          "quote": "次年到访榆渡"
+        },
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "ferry",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "cross-punctuation/cross-clip/0/2",
+          "scene": "cross-punctuation",
+          "cue": "cross-clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "cross-punctuation/cross-clip/12/14",
+          "scene": "cross-punctuation",
+          "cue": "cross-clip",
+          "span": {
+            "start": 12,
+            "end": 14,
+            "quote": "榆渡"
+          }
+        },
+        "predicate": {
+          "start": 10,
+          "end": 12,
+          "quote": "到访"
+        },
+        "negation": null,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-ruan-ferry",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "ferry",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 13,
+            "end": 19,
+            "quote": "阮岑到访榆渡"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    },
+    {
+      "assertion": {
+        "id": "a51ea9b198f940ada90c1345dd8f45",
+        "scene": "cross-punctuation",
+        "cue": "cross-clip",
+        "span": {
+          "start": 8,
+          "end": 22,
+          "quote": "次年到访榆渡，随后使用青纹筹"
+        },
+        "actionSpan": {
+          "start": 15,
+          "end": 22,
+          "quote": "随后使用青纹筹"
+        },
+        "kind": "use",
+        "subject": "ruan",
+        "object": "rod",
+        "year": 820,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "cross-punctuation/cross-clip/0/2",
+          "scene": "cross-punctuation",
+          "cue": "cross-clip",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "cross-punctuation/cross-clip/19/22",
+          "scene": "cross-punctuation",
+          "cue": "cross-clip",
+          "span": {
+            "start": 19,
+            "end": 22,
+            "quote": "青纹筹"
+          }
+        },
+        "predicate": {
+          "start": 17,
+          "end": 19,
+          "quote": "使用"
+        },
+        "negation": null,
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "att-ruan-rod",
+          "kind": "use",
+          "subject": "ruan",
+          "object": "rod",
+          "year": 820,
+          "polarity": "supports",
+          "document": "jia",
+          "span": {
+            "start": 20,
+            "end": 27,
+            "quote": "阮岑使用青纹筹"
+          }
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "disjunction-or-clip-7-coordinate-ambiguity",
+      "kind": "coordinate-ambiguity",
+      "scene": "disjunction",
+      "cue": "or-clip",
+      "span": {
+        "start": 7,
+        "end": 12,
+        "quote": "榆渡或北庭"
+      },
+      "detail": "并列主体与“或”选地点存在多种对应读法，不能按排列顺序认定；已列出可核查候选，需人工确定对应段落",
+      "readings": [
+        {
+          "subject": "ruan",
+          "object": "ferry",
+          "subjectSpan": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          },
+          "objectSpan": {
+            "start": 7,
+            "end": 9,
+            "quote": "榆渡"
+          }
+        },
+        {
+          "subject": "ruan",
+          "object": "beiting",
+          "subjectSpan": {
+            "start": 0,
+            "end": 2,
+            "quote": "阮岑"
+          },
+          "objectSpan": {
+            "start": 10,
+            "end": 12,
+            "quote": "北庭"
+          }
+        },
+        {
+          "subject": "qiao",
+          "object": "ferry",
+          "subjectSpan": {
+            "start": 3,
+            "end": 5,
+            "quote": "阮峤"
+          },
+          "objectSpan": {
+            "start": 7,
+            "end": 9,
+            "quote": "榆渡"
+          }
+        },
+        {
+          "subject": "qiao",
+          "object": "beiting",
+          "subjectSpan": {
+            "start": 3,
+            "end": 5,
+            "quote": "阮峤"
+          },
+          "objectSpan": {
+            "start": 10,
+            "end": 12,
+            "quote": "北庭"
+          }
+        }
+      ]
+    }
+  ],
+  "fingerprint": "eaa49fc8d3d5ac28eb9cfd038fb99ba3eeedfe4ef166f01f74144893a616c65f",
+  "reviews": []
+}

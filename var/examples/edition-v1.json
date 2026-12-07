@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "edition": "example-prop-v1",
+  "mode": "companion",
+  "source": "efb72c3381cf00abec9ee63e26366ab8387f91c44cd1df89c04da4dc0891b465",
+  "chapters": [
+    {
+      "scene": "main",
+      "title": "一条字幕里的三个拆开动作",
+      "cues": [
+        {
+          "cue": "clip",
+          "at": 1000,
+          "ends": 8000,
+          "label": "历史说明",
+          "text": "阮岑担任校历使，到访了榆渡，使用了青纹筹。",
+          "claims": [
+            {
+              "id": "45bd74b3a21fa05b7e92f953356ad5",
+              "range": {
+                "start": 0,
+                "end": 20,
+                "quote": "阮岑担任校历使，到访了榆渡，使用了青纹筹"
+              },
+              "evidence": [
+                {
+                  "document": "jia",
+                  "edition": "example-jia-1",
+                  "credit": "拟造《昭宁历簿》甲叶（本地示例，全部人名地名年号均为虚构）",
+                  "span": {
+                    "start": 5,
+                    "end": 12,
+                    "quote": "阮岑担任校历使"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "cf897273885ccc549d045c0f6b6679",
+              "range": {
+                "start": 0,
+                "end": 20,
+                "quote": "阮岑担任校历使，到访了榆渡，使用了青纹筹"
+              },
+              "evidence": [
+                {
+                  "document": "jia",
+                  "edition": "example-jia-1",
+                  "credit": "拟造《昭宁历簿》甲叶（本地示例，全部人名地名年号均为虚构）",
+                  "span": {
+                    "start": 13,
+                    "end": 19,
+                    "quote": "阮岑到访榆渡"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "e066b3434f37e201ac91533de04793",
+              "range": {
+                "start": 0,
+                "end": 20,
+                "quote": "阮岑担任校历使，到访了榆渡，使用了青纹筹"
+              },
+              "evidence": [
+                {
+                  "document": "jia",
+                  "edition": "example-jia-1",
+                  "credit": "拟造《昭宁历簿》甲叶（本地示例，全部人名地名年号均为虚构）",
+                  "span": {
+                    "start": 20,
+                    "end": 27,
+                    "quote": "阮岑使用青纹筹"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "rejected": [],
+  "digest": "6beccad1e228cc7141fc7e37874e6c233f5736431e4d8ce0c873c200f2b3bc6c"
+}

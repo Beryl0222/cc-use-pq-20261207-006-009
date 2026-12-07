@@ -15,7 +15,9 @@ function unpack(check:Check){
 }
 function look(result:Assignment){
   const a=result.check.assertion;
-  return {id:a.id,span:a.span,year:a.year,subject:a.subject,object:a.object,kind:a.kind,view:a.view,
+  return {id:a.id,span:a.span,actionSpan:a.actionSpan??a.span,year:a.year,subject:a.subject,object:a.object,
+    kind:a.kind,view:a.view,negation:a.negation??null,coordination:a.coordination??null,
+    provisional:a.provisional===true,
     refs:unpack(result.check),decision:result.stage,
     review:result.records.map(r=>({role:r.role,reviewer:r.reviewer,disposition:r.disposition,note:r.note}))};
 }
